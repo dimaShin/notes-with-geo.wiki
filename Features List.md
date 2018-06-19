@@ -1,5 +1,9 @@
 **Features list**
 
+**Base Features**
+-
+1. Notes with checklist and very easy way to add item to the specific checklist (maybe speaking/ siri)
+
 **API:**
 1. Sign up
 User should be able to sign up to the system. Confirmation email should be sent
